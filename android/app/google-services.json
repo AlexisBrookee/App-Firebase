@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446360786077",
+    "project_id": "appfirebase-alexislo",
+    "storage_bucket": "appfirebase-alexislo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446360786077:android:2b2053f1bb53f55242f074",
+        "android_client_info": {
+          "package_name": "com.mifirebase.appfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoDLf4wrU6k-SsR14d5Z6dyWFSfqe4f-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
