@@ -1,4 +1,5 @@
-import 'package:appfirebase/pages/add_usuario_page.dart'; 
+import 'package:appfirebase/pages/add_usuario_page.dart';
+import 'package:appfirebase/pages/edit_usuario_page.dart'; // <--- 1. NUEVO IMPORT (Paso 3)
 import 'package:appfirebase/pages/home_page.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -23,8 +24,8 @@ class MyApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (context) => const Home(),
-        
-        '/add': (context) => const AddUsuario(), 
+        '/add': (context) => const AddUsuario(),
+        '/edit': (context) => const EditUsuario(), // <--- 2. NUEVA RUTA (Paso 3)
       },
     );
   }
